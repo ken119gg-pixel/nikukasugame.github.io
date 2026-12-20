@@ -1,1 +1,0 @@
-# ken119gg-pixel.github.io
